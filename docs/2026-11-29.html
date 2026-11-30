@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-11-29 · 每日汇总</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75;background:#f6f7f9;color:#1c1e21}
+@media (prefers-color-scheme:dark){body{background:#14161a;color:#e8eaed}}
+.wrap{max-width:720px;margin:0 auto;padding:16px}
+header.site{padding:20px 0 8px}
+header.site h1{font-size:24px;margin:0}
+header.site .sub{opacity:.65;font-size:13px;margin-top:4px}
+nav.top{display:flex;gap:16px;padding:10px 0;border-bottom:1px solid rgba(128,128,128,.3);margin-bottom:16px}
+nav.top a{color:inherit;text-decoration:none;font-weight:600}
+section.card{background:rgba(255,255,255,.7);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:16px 18px;margin:16px 0}
+@media (prefers-color-scheme:dark){section.card{background:rgba(255,255,255,.05)}}
+section.card h2{margin-top:0;font-size:20px}
+article h1{font-size:20px}article h2{font-size:18px}article h3{font-size:16px;margin:18px 0 6px}
+article p{margin:8px 0}
+article ul,article ol{padding-left:22px;margin:8px 0}
+article li{margin:5px 0}
+a{color:#2563eb;word-break:break-all}
+@media (prefers-color-scheme:dark){a{color:#7aa7ff}}
+ul.archive{list-style:none;padding:0}
+ul.archive li{padding:10px 0;border-bottom:1px solid rgba(128,128,128,.2)}
+footer{opacity:.55;font-size:12px;padding:24px 0;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>每日汇总</h1><div class="sub">AI 热点 · 免费福利，每天早上更新</div></header>
+<nav class="top"><a href="index.html">今日</a><a href="archive.html">归档</a></nav>
+<h2>2026-11-29</h2>
+<section class="card"><h2>AI 热点</h2><article><h3>AI 热点 · 11月29日</h3>
+<h3>新模型</h3>
+<p><strong>1. Sber 发布 GigaChat 4：708B 开源权重走 MIT 协议，单模型内可切换快慢两种模式，11月26日</strong></p>
+<p>俄罗斯 Sber 在 AI Journey 大会上发布 GigaChat 4：旗舰 GigaChat4-708B-A41B 总参数 708B、每 token 激活 41B，100 万上下文，FP8/BF16/GGUF 权重与技术报告都已上架；同一权重内可按请求切换 instant（快答）与 reasoning（慢想）两种模式，不用像上代那样分两个模型。官方自报 SWE-bench Verified 推理模式 80.89 分、Terminal-Bench 2.0 71.26 分，但同表里 GLM-5.3 的 SWE-bench 是 86.67 分，跑分并非同级最强；37B 的小版本用的是非商业许可。FP8 完整跑起来要两台 8 卡 H100，普通用户更适合等第三方托管或只看技术报告。 <a href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B" rel="noopener">Hugging Face 模型卡（Sber 官方）</a></p>
+<h3>2. 北京 Sand AI 发布视频旗舰 MAGI-2：30 秒 1080p 音画同步生成，11月24日</h3>
+<p>480B 参数的 MoE 视频模型，单次生成 4–30 秒 1080p/25fps 视频，对白口型、音效、环境音与配乐一次生成，还能接受最多 20 个图文音参考；Artificial Analysis 视频榜 4 项平均 Elo 1150.3，比 8 月的 Preview 版高 151.8 分。目前只能在 Higgsfield 上用，API 价 0.08 美元/秒；官方承诺会开源权重并补技术报告，但没给日期和协议。 <a href="https://sand.ai/blog/magi-2/" rel="noopener">Sand.ai 官方博客</a></p>
+<h3>新应用与新功能</h3>
+<p><strong>3. VAST 推出 Tripo H3.5 Preview：3D 生成面数上限提到 500 万，主打能直接打印，11月25日</strong></p>
+<p>新一代高精度 3D 基座模型，文生/图生 3D 的三角面片从 H3.1 的 200 万上限提到 500 万（2.5 倍），原生生成水密网格并自带可打印性检查与自动修复，对 3D 打印和游戏主角级资产更友好。预览期每次生成 30 积分，免费用户可生成查看、导出需付费；VAST 自称盲测胜率是第二名的 2.3 倍，未经第三方验证。 <a href="https://tpsreport.news/news/tripo-h3-5-preview-vast-3d-model-printable-meshes" rel="noopener">TPS Report（转述量子位 2026-11-26 报道）</a></p>
+<h3>论文与开源工具</h3>
+<h3>4. 腾讯开源 DFly2：复用大模型自己的稀疏缓存做推测解码，11月26日</h3>
+<p>腾讯混元团队开源的推测解码 drafter（0.85B、5 层）：不再给小模型另建一份 KV 缓存，而是直接读目标模型已选好的稀疏注意力位置与缓存，配 Hy4 flash、DeepSeek-V4.1-Flash、GLM-5.3-Flash 三个目标的权重与 AngelSpec 训练代码一并放出。腾讯称智能体任务解码最高快 4.2 倍，但该数字未出现在论文表格中；论文数据是解码 3.41 倍、整请求 1.67 倍，64K 长上下文编码任务吞吐比 DSpark 高 81%，均为腾讯自测峰值。 <a href="https://news.sulat.com/2026/11/27/tencent-dfly2/" rel="noopener">Sulat（转述腾讯发布）</a></p>
+<h3>5. OS-Omni：首个跨六平台的电脑智能体长程评测，最强模型仍落后人类 8.8 分，11月25日</h3>
+<p>覆盖 Windows、Ubuntu、macOS、iOS、Android 与 Web 的电脑操作智能体评测，v1 共 300 个任务、每平台 48 个，另有 12 个跨设备流程；人类平均要 67.54 步才能做完，远长于 OSWorld 的 15 步。最强的 Claude Opus 5.5 平均成功率 68.5%，低于人类参考值 77.3%，且平台差距极大：Gemini 4 Argon 在 Ubuntu 上 95.8%，在 iOS 上只有 18.8%。评测代码与任务已开源，做电脑智能体的人可以直接拿它当标尺。 <a href="https://arxiv.org/abs/2611.34232v1" rel="noopener">arXiv</a></p>
+<p><strong>6. 「Solve Vision with Code」：让编程智能体写程序画视频，视觉推理分反超视频生成模型，11月25日</strong></p>
+<p>同一批视觉推理题、同一评分器下对比两种做法：视频模型直接去噪生成答案视频，编程智能体则写程序渲染答案视频；500 道题的 VBVR-Pro-Bench 上，Codex（GPT-6-Astra）0.923 分、Claude Code 0.894、Gemini CLI 0.893，都比最强的视频模型 0.670 高出 0.22 以上，开源模型里最好的 GLM-5 也有 0.572。结论只适用于“答案能从首帧加提示算出来”的结构化任务，不能推广到所有视觉推理；作者也提醒，感知类题目的优势可能被程序能精确量像素这一点放大。 <a href="https://arxiv.org/html/2611.34813" rel="noopener">arXiv</a></p>
+<h3>7. 英伟达论文：把上下文管理权还给模型，GPT-6.1 在 32K 预算下得分接近三倍，11月25日</h3>
+<p>现在智能体框架多在窗口满时替模型做摘要压缩，这篇论文改让模型自己通过上下文 API 决定何时压缩、压缩什么；在 OfficeQA Pro v2 上，32K 预算下 GPT-6.1 得分从 21% 提到 56%，Kimi 则在输入 token 少 41% 的情况下仍有提升。配套的推理引擎改动可复用未改后缀的 KV 缓存，单请求预填充算力最多省 15% 且精度无可测变化；对做长程智能体的人，这是“训模型管上下文 + 引擎支持缓存编辑”的新协同方向。 <a href="https://arxiv.org/abs/2611.34147v1" rel="noopener">arXiv</a></p>
+<h3>待核区</h3>
+<ul><li>OpenAI 11 月 24 日预印本称矩阵乘法指数 ω 恰好等于 9/4：截至 11 月 28 日仍无具名专家复核下界；11 月 27 日浙大团队在 IACR 贴出以该结果为前提的离散对数算法预印本，Scott Aaronson 同日晚间暗示理论密码学将有重大突破发布，但称对现行密码系统无迫在眉睫的危险；“AI 破解 RSA”的传言仍无任何实证。</li><li>网传约 940 页广义黎曼猜想手稿：数学家 John Baez 的拆解指出第 13 章缺失、约 444 页被指存在硬伤，尚无可直接核对的完整证明与独立验证，暂不作正式条目。</li></ul>
+<p>以上均来自所列出处，营销通稿和纠纷类信息已过滤。</p></article></section>
+<section class="card"><h2>每日免费福利</h2><article><h2>每日免费福利 · 2026年11月29日</h2>
+<h3>今日新增</h3>
+<h4>AI 额度</h4>
+<h3>1. Devin：SWE-2 Flash、SWE-2、SWE-2.1 三款编程模型限时免费</h3>
+<ul><li>平台/应用：Devin（Cognition 的 AI 编程工具，Devin Desktop 桌面端 / Devin CLI 命令行）</li><li>内容：SWE-2 Flash（276B-A12B MoE 编程模型，官方称速度为 SWE-2 的 3 倍、价格 1/5）；SWE-2（旗舰编程模型）；SWE-2.1（最新旗舰，Low / Medium / High / XHigh / Max 五档推理力度）</li><li>福利内容：三款模型在免费窗口内免费使用（额度消耗方式以所选套餐为准）</li><li>SWE-2 Flash：免费至 2026-12-04 18:00 UTC（北京时间 12-05 02:00）；之后按 $0.10 / 百万输入 tokens、$0.50 / 百万输出 tokens 计费</li><li>SWE-2：自助套餐免费至 2026-11-30（太平洋时间，北京时间约 12-01 16:00）；12 月按 $0.50 / 百万输入、$2.50 / 百万输出计费</li><li>SWE-2.1：自助套餐免费至 2026-12-08（太平洋时间，北京时间约 12-09 16:00）；之后至 2027-01-30 按 $0.50 / 百万输入、$2.50 / 百万输出计费（Ultrafast 档不参与免费）</li><li>持续多久 / 到期时间：见上，三款到期时间不同</li><li>限制与条件：仅 Devin Desktop 与 Devin CLI 内可用，不适用于 Devin 云端会话；SWE-2 Flash 免费版仅可选 Medium 档，High / Max 需付费套餐；模型定位：SWE-2.1 为 Cognition 最新旗舰编程模型，SWE-2 Flash 适合日常自动化、代码审查、小功能开发（官方基准为厂商自测数据，暂无独立第三方复现）</li><li>怎么领：注册 Devin 账号，下载 Devin Desktop 或安装 Devin CLI（macOS / Linux / WSL：<code>curl -fsSL https://cli.devin.ai/install.sh | bash</code>），在聊天输入框下方的模型选择器里选对应模型即可</li><li>来源链接：https://docs.devin.ai/desktop/chat/models（Devin 官方文档，页面更新于 2026-11-25，核查日期 2026-11-29）</li></ul>
+<h3>快到期提醒</h3>
+<ul><li><strong>AutoClaw 每周登录 100M tokens（M11W4）</strong>：今天最后一天，2026-11-29 23:59 截止</li><li><strong>以下 5 项还剩 1 天，2026-11-30 截止</strong>：七牛 Conatus Free 每日 100M tokens；Fireworks Muse Glimmer 免费训练；HeyGen Voice Turbo Free；WorkBuddy Hy4 Flash 免费；Qoder HungerG 免费</li><li><strong>GOG《Dead Age 2》免费领</strong>：还剩 1 天，2026-11-30 约 22:00（北京时间）截止</li><li><strong>Kiroween 2026 黑客松 4000 免费 Kiro 额度</strong>：申请截止 2026-12-01 12:00 PT（北京时间 12-02 04:00），还剩不到 3 天；须在 12-04 前兑换并提交参赛作品</li></ul>
+<p>以上均来自所列官方出处，已过滤无法验证和低于价值门槛的福利。</p></article></section>
+<footer>最后更新：2026-11-30 01:19</footer>
+</div>
+</body>
+</html>

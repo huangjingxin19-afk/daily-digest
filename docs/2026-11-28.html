@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-11-28 · 每日汇总</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75;background:#f6f7f9;color:#1c1e21}
+@media (prefers-color-scheme:dark){body{background:#14161a;color:#e8eaed}}
+.wrap{max-width:720px;margin:0 auto;padding:16px}
+header.site{padding:20px 0 8px}
+header.site h1{font-size:24px;margin:0}
+header.site .sub{opacity:.65;font-size:13px;margin-top:4px}
+nav.top{display:flex;gap:16px;padding:10px 0;border-bottom:1px solid rgba(128,128,128,.3);margin-bottom:16px}
+nav.top a{color:inherit;text-decoration:none;font-weight:600}
+section.card{background:rgba(255,255,255,.7);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:16px 18px;margin:16px 0}
+@media (prefers-color-scheme:dark){section.card{background:rgba(255,255,255,.05)}}
+section.card h2{margin-top:0;font-size:20px}
+article h1{font-size:20px}article h2{font-size:18px}article h3{font-size:16px;margin:18px 0 6px}
+article p{margin:8px 0}
+article ul,article ol{padding-left:22px;margin:8px 0}
+article li{margin:5px 0}
+a{color:#2563eb;word-break:break-all}
+@media (prefers-color-scheme:dark){a{color:#7aa7ff}}
+ul.archive{list-style:none;padding:0}
+ul.archive li{padding:10px 0;border-bottom:1px solid rgba(128,128,128,.2)}
+footer{opacity:.55;font-size:12px;padding:24px 0;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>每日汇总</h1><div class="sub">AI 热点 · 免费福利，每天早上更新</div></header>
+<nav class="top"><a href="index.html">今日</a><a href="archive.html">归档</a></nav>
+<h2>2026-11-28</h2>
+<section class="card"><h2>AI 热点</h2><article><h3>AI 热点 · 11月28日</h3>
+<h3>新模型</h3>
+<h3>1. Liquid AI 发布 d1.3-ultra：决策模型新登顶，单次任务成本约低六成，11月27日</h3>
+<p>不生成文本、只输出校准概率的“决策模型”d1.3-ultra 在 Artificial Analysis 决策指数 v2.1 上拿到 76.4 分，27 个模型中排第一；与 Bison 31B 四舍五入后同分，未四舍五入则以 76.4 对 75.9 略胜。按该榜单的每百万任务成本算，133 美元对 345 美元，约低六成；API 输入价 0.042 美元/百万 token，上下文约 64K。新能力有三项：给选项排序（top-k）、从图片和音频里直接读数字与日期、在音频里定位某句话的起止时间。已在 Liquid 控制台和 API 上线，OpenRouter 与 Vercel 称“即将”接入；分数是第三方独立实测，但“便宜六成”按任务计价口径算，具体省多少看工作负载。 <a href="https://news.sulat.com/2026/11/28/liquid-ai-decision-model-ultra/" rel="noopener">Sulat（转述 Liquid AI 官方发布）</a></p>
+<p><strong>2. 上海 AI 实验室发布 Sage-Med-Preview：35B 医疗多模态模型，31 项公开基准平均分超 235B 的同类开源模型，11月27日</strong></p>
+<p>基于 Intern-S2-Preview 的 MoE 模型，总参数 35B、每 token 激活 3B，CT、MRI、X 光、超声、病理、内镜等 40 多种模态的问答、读片、写报告、视觉定位（框出病灶）由一个模型承担；官方自报在 31 项公开医疗多模态基准上平均 58.26%，高于 235B 的 Hulu-Med（50.99%）和自家底座 Intern-S2-Preview（52.24%），部分任务上接近 GPT-6.2-Sol。权重已上架 Hugging Face，vLLM 单张 H200 即可跑，定位为科研用途、临床使用须专家验证；注意模型卡目前未标注许可证，商用前需先确认。 <a href="https://huggingface.co/papers/2611.34575" rel="noopener">Hugging Face 论文页（上海 AI 实验室）</a></p>
+<h3>3. 腾讯发布 Hy3D 3.6：原生 3D 生成瞄准专业制作，默认面数提到 200 万，11月27日</h3>
+<p>新一代 3D 基础模型主攻高模与 PBR 材质贴图：默认面数从 50 万提到 200 万（4 倍），贴图分辨率最高 8K，几何表面更平整、贴图与几何贴合度更高，角色、生物、服装、复杂道具这类曲面资产是强项。已作为 API 上线腾讯云 Token Hub，并接入创意智能体 Miora、游戏资产平台 LAP、影视 AI 平台 WorkRally；普通用户通过混元 3D 服务每天可免费试 5 次。几百位专业美术师的盲测结果是腾讯官方说法，称几何、贴图、可用性三项均胜过同类模型。 <a href="https://technode.com/2026/11/27/tencent-launches-hy3d-3-6-for-professional-3d-asset-generation/" rel="noopener">TechNode（转述腾讯发布）</a></p>
+<p><strong>4. Sber 开源 GigaAM-v4 与 Multilingual-v2：MIT 协议的流式语音识别，俄语词错率不到 Whisper 的四成，11月27日</strong></p>
+<p>两个开源语音识别模型均支持 160/320/640ms 流式识别、边说边出字：GigaAM-v4 238M 参数，覆盖俄语和英语；Multilingual-v2 776M 参数，覆盖 21 种语言。官方自测：英语平均词错率 7.28%，略低于 Whisper large-v3 的 7.70%；俄语 5.99%，明显低于 Whisper 的 16.01%；多语言版全上下文平均词错率 3.96%。可本地离线部署，适合字幕、语音助手、客服场景；英文数字是 Sber 自测，尚未经第三方复核。 <a href="https://huggingface.co/ai-sage/GigaAM-Multilingual-v2" rel="noopener">Hugging Face 模型卡（Sber 官方）</a></p>
+<h3>开放与套餐变化</h3>
+<p><strong>5. Gemini 4 Argon / Carbon 的 API 优惠价 12 月 1 日到期，输入输出双双翻倍，11月27日</strong></p>
+<p>Gemini 4 Argon 与 Carbon 的 API 推广价只到 11 月 30 日：12 月 1 日起输入从 2 美元/百万 token 涨到 4 美元，输出从 10 美元涨到 20 美元，直接翻倍；缓存输入同步从 0.10 美元涨到 0.20 美元，批量价也翻倍（输入 1→2 美元、输出 5→10 美元）。同日到期的还有 Gemini 3.8 Flash 的优惠：2027 年 1 月 1 日起从 0.75/3.75 美元涨到 1.50/7.50 美元。最近在用这两个模型跑量的话，周末前值得按 12 月的价格重算一次成本。 <a href="https://medium.com/@adityaarsharma/openai-vs-claude-vs-gemini-api-pricing-nov-2026-8d60335b8810" rel="noopener">Medium（作者 11 月 27 日核对官方定价页）</a></p>
+<h3>论文与开源工具</h3>
+<p><strong>6. Stable Gated DeltaNet-2：给线性注意力“上保险”，128K 长上下文检索分从 4.82 提到 11.62，11月25日</strong></p>
+<p>中科大、港科大（广州）、南科大、上交大与 MemTensor 的团队分析了 Gated DeltaNet-2 在长上下文训练中状态爆炸的原因——擦除方向不对称导致状态指数级增长，64K 预训练 8 次跑挂了 3 次；提出的 Stable GDN-2 用对称擦除加衰减约束的残差写入，证明状态增长上界为 O(√T)。1.6B 模型上，128K 的 RULER 平均分从 4.82 提到 11.62（+6.80 分），9 项下游任务平均准确率也有小幅提升；该论文 11 月 27 日登顶 Hugging Face Daily Papers。 <a href="https://arxiv.org/abs/2611.34051v1" rel="noopener">arXiv</a></p>
+<p><strong>7. Hugging Face 出多智能体训练教程：四个 0.6B 小模型学会互相“报数”，全程可复现，11月26日</strong></p>
+<p>新系列《Swarms, Flocks, Gangs》第一篇：四个智能体共用一个 Qwen3-0.6B 策略，各自只掌握一个 1–99 的私有数字，必须互相传消息才能排出完整顺序；75 轮训练后成功率从 6.6% 升到 82.3%，留出测试集 32 题做对 26 题（81.25%），每队生成 token 从约 12827 降到 8026（少 37.4%，为训练期测量）。配套 TRL 示例可在 Hugging Face Jobs 上用 2 张 H200 约 5 小时、约 50 美元复现；作者也坦言，这只能证明“会配合”，还不能证明多智能体比单模型更省算力。 <a href="https://huggingface.co/blog/training-swarms" rel="noopener">Hugging Face 官方博客</a></p>
+<h3>待核区</h3>
+<ul><li>OpenAI 11 月 24 日预印本称矩阵乘法指数 ω 恰好等于 9/4：Lean 形式化只覆盖无除法电路，截至 11 月 27 日仍无具名专家复核；同批的 VP vs VNP 分离证明 Anthropic 同日也贴出了竞争版本，同样无人核查。</li><li>网传约 940 页广义黎曼猜想手稿：数学家 John Baez 的拆解指出第 13 章缺失、约 444 页被指存在硬伤，尚无可直接核对的完整证明与独立验证，暂不作正式条目。</li></ul>
+<p>以上均来自所列出处，营销通稿和纠纷类信息已过滤。</p></article></section>
+<section class="card"><h2>每日免费福利</h2><article><h2>每日免费福利 · 2026年11月28日</h2>
+<h3>今日新增</h3>
+<h4>AI 额度</h4>
+<h3>1. Kiroween 2026 黑客松：4000 免费 Kiro 额度（首次报出，申请快截止）</h3>
+<ul><li>平台/应用：Kiro（AWS 的 AI 编程 IDE）× Devpost 黑客松 Kiroween 2026</li><li>内容：注册参赛者可申请一次性 4000 Kiro 额度，约等于 4 个月 Pro 套餐（Pro 为 $20/月含 1000 额度），约 $160 价值；额度可用于 Kiro 内所在地区支持的所有模型</li><li>福利内容：一次性 4000 额度，不可追加</li><li>持续多久 / 到期时间：申请截止 2026-12-01 12:00 PT（北京时间 12-02 04:00）；兑换码须在 2026-12-04 前兑换，过期不补；兑换后的额度有效期至 2026-12-31 23:59 PT</li><li>限制与条件：须注册 Kiroween 2026 黑客松，并在 2026-12-04 14:00 PT 前提交参赛作品；领额度须通过 Didit 身份验证（自拍 + 政府证件）；额度仅用于搭建参赛作品，先到先得，审核约 48 小时；中国是否在参赛地区内需以官方规则为准</li><li>怎么领：① 注册 Kiro 账号（app.kiro.dev），记下 Kiro user ID；② 在 kiroween.devpost.com 注册黑客松；③ 在 Resources 页填额度申请表（12-01 12:00 PT 前）；④ 完成身份验证后收到兑换码，12-04 前在 Kiro 内兑换</li><li>来源链接：https://kiroween.devpost.com/details/credit-info（官方 Devpost 页面，核查日期 2026-11-28）</li></ul>
+<h4>限时免费抢</h4>
+<h3>2. GOG：《Dead Age 2》免费领，永久入库</h3>
+<ul><li>平台/应用：GOG（PC，DRM-free）</li><li>内容：2021 年僵尸生存 RPG《Dead Age 2》（回合制战斗 + 基地经营 + Roguelike，80 个地点、6 种结局），原价 $17.99，领取后永久保留在库中</li><li>持续多久 / 到期时间：2026-11-30 截止（约北京时间 22:00，以 GOG 页面倒计时为准）</li><li>限制与条件：需 GOG 账号；领取时须同意接收 GOG 营销邮件</li><li>怎么领：登录 GOG 官网首页的 giveaway 横幅领取，或打开游戏页面领取：https://www.gog.com/en/game/dead_age_2</li><li>来源链接：https://www.gog.com/en/game/dead_age_2（GOG 官方页面，核查日期 2026-11-28，页面显示价格 0 USD）</li></ul>
+<h3>快到期提醒</h3>
+<ul><li><strong>AutoClaw 每周登录 100M tokens（M11W4）</strong>：还剩 1 天，2026-11-29 23:59 截止</li><li><strong>以下 5 项还剩 2 天，2026-11-30 截止</strong>：七牛 Conatus Free 每日 100M tokens；Fireworks Muse Glimmer 免费训练；HeyGen Voice Turbo Free；WorkBuddy Hy4 Flash 免费；Qoder HungerG 免费</li></ul>
+<p>以上均来自所列官方出处，已过滤无法验证和低于价值门槛的福利。</p></article></section>
+<footer>最后更新：2026-11-30 01:19</footer>
+</div>
+</body>
+</html>

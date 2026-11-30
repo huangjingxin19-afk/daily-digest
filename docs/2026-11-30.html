@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-11-30 · 每日汇总</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75;background:#f6f7f9;color:#1c1e21}
+@media (prefers-color-scheme:dark){body{background:#14161a;color:#e8eaed}}
+.wrap{max-width:720px;margin:0 auto;padding:16px}
+header.site{padding:20px 0 8px}
+header.site h1{font-size:24px;margin:0}
+header.site .sub{opacity:.65;font-size:13px;margin-top:4px}
+nav.top{display:flex;gap:16px;padding:10px 0;border-bottom:1px solid rgba(128,128,128,.3);margin-bottom:16px}
+nav.top a{color:inherit;text-decoration:none;font-weight:600}
+section.card{background:rgba(255,255,255,.7);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:16px 18px;margin:16px 0}
+@media (prefers-color-scheme:dark){section.card{background:rgba(255,255,255,.05)}}
+section.card h2{margin-top:0;font-size:20px}
+article h1{font-size:20px}article h2{font-size:18px}article h3{font-size:16px;margin:18px 0 6px}
+article p{margin:8px 0}
+article ul,article ol{padding-left:22px;margin:8px 0}
+article li{margin:5px 0}
+a{color:#2563eb;word-break:break-all}
+@media (prefers-color-scheme:dark){a{color:#7aa7ff}}
+ul.archive{list-style:none;padding:0}
+ul.archive li{padding:10px 0;border-bottom:1px solid rgba(128,128,128,.2)}
+footer{opacity:.55;font-size:12px;padding:24px 0;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><h1>每日汇总</h1><div class="sub">AI 热点 · 免费福利，每天早上更新</div></header>
+<nav class="top"><a href="index.html">今日</a><a href="archive.html">归档</a></nav>
+<h2>2026-11-30</h2>
+<section class="card"><h2>AI 热点</h2><article><h3>AI 热点 · 11月30日</h3>
+<h3>论文与开源工具</h3>
+<p><strong>1. 黎曼猜想精简版 Lean 证明通过独立验证：1737 万行压到 7.6 万行代码，六种检查器全过，11月29日</strong></p>
+<p>Anthropic 研究员 Luke Sernau 等人用 Claude 把 11 月 20 日公开的 1737 万行（总行数）Lean 形式化证明重写成两个短版：可读版 803 个文件、299,902 行代码，精简版 794 个文件、76,149 行代码，两版证明的都是同一组五个定理（Mathlib 的黎曼猜想及狄利克雷 L 函数的广义版本）。MIT 数学家 Andrew Sutherland 的验证页（11 月 27 日更新）记录：两版在 Lean v4.35.0 下无错编译，全部模块都经 Lean 内核重放，两台机器独立导出的证明文件逐字节一致，六种检查器（Lean 默认与严格版内核、nanoda、lean4lean、con-leche、con-ron）全部通过；据量子位报道，滑铁卢大学团队也独立重建了全部 794 个模块。Sutherland 还用这份证明在 Lean 里推出了 Schoenfeld 误差界，端到端涉及 206,292 项形式化声明、耗时约 2 小时 26 分钟。但这只是机器核对：至今没有数学家完整读通过这份证明，也没有配套论文，克莱数学研究所官网仍把黎曼猜想标为「Active」。 <a href="https://math.mit.edu/~drew/shortgrh/" rel="noopener">MIT 验证页（Andrew Sutherland）</a></p>
+<h3>待核区</h3>
+<ul><li>OpenAI 11 月 24 日预印本称矩阵乘法指数 ω 恰好等于 9/4：截至 11 月 29 日仍无具名专家复核下界；11 月 27 日浙大团队在 IACR 贴出以该结果为前提的离散对数算法预印本；Aaronson 11 月 27 日澄清，他掌握的具体信息指向一项理论密码学突破，但不会对现行部署的密码系统构成迫在眉睫的危险，《卫报》11 月 28 日作了报道；截至 11 月 29 日没有任何实验室公布密码学突破，「AI 破解 RSA」的传言仍无任何实证。</li><li>网传约 940 页广义黎曼猜想手稿：数学家 John Baez 的拆解指出第 13 章缺失、约 444 页被指存在硬伤，尚无可直接核对的完整证明与独立验证，暂不作正式条目（注意：这与上面已通过机器验证的 Lean 形式化证明不是同一份材料）。</li></ul>
+<p>以上均来自所列出处，营销通稿和纠纷类信息已过滤。</p></article></section>
+<section class="card"><h2>每日免费福利</h2><article><h2>每日免费福利 · 2026年11月30日</h2>
+<h3>今日新增</h3>
+<h4>AI 额度</h4>
+<h3>1. 硅基流动：电信星辰 Xing4.1-Preview 限时免费调用</h3>
+<ul><li>平台/应用：硅基流动 SiliconFlow（网站 / OpenAI 兼容 API）</li><li>内容：XingChenAGI/Xing4.1-Preview，中国电信星辰最新开源模型，285B MoE（单 token 激活 17B），原生 100 万 token 上下文，面向代码开发与长程 Agent 任务；权重已在 Hugging Face 开源（Apache 2.0）</li><li>福利内容：输入、输出与缓存命中均免费（官网模型页标注「限时免费」）</li><li>持续多久 / 到期时间：官方未注明截止日期（第三方消息称免费至 12 月 15 日、之后转两折，未经官方确认，以价目页为准）</li><li>限制与条件：需注册并完成个人实名认证（支付宝扫码人脸识别）；免费模型有限速，具体以模型页为准；官网模型页标注「仅支持英文」，中文能力待实测；模型定位：旗舰级大模型，综合能力达到可用线，突出点是 1M 超长上下文与 Agent/代码任务</li><li>怎么领：注册登录 cloud.siliconflow.cn → 用户中心完成实名认证 →「API 密钥」页创建 Key；调用 Base URL 为 https://api.siliconflow.cn/v1，模型名填 XingChenAGI/Xing4.1-Preview</li><li>来源链接：https://cloud.siliconflow.cn/models（硅基流动官方模型页，核查日期 2026-11-30）</li></ul>
+<h3>2. Kimi for Science：科研项目最高 2 万美元 API 额度（需申请评审）</h3>
+<ul><li>平台/应用：Kimi（月之暗面）官网申请页</li><li>内容：面向自然科学、工程及相关交叉学科研究者与研究团队的科研支持计划，额度用于调用 Kimi K3.1 Pro 等模型</li><li>福利内容：入选项目最高 $20,000 Kimi API 额度（官方称约 70 亿 tokens），具体数额按研究需求与评审结果定；另附 Kimi 团队技术支持、新模型早期访问、科研与社区资源</li><li>持续多久 / 到期时间：首批申请 12 月 8 日截止，之后还会开新批次</li><li>限制与条件：需提交申请并通过评审，申请内容包括研究背景、正在做的任务、数据来源、现有工作流、打算如何使用 Kimi 及如何评估结果；额度仅用于模型调用，不是现金资助；同一团队可多次提交，只评审最近一次；面向科研人员——大二本科生如有明确的科研/竞赛课题可尝试申请，没有课题不建议硬凑</li><li>怎么领：在 Kimi 官网 Kimi for Science 页面提交申请，结果通过申请时填写的邮箱通知</li><li>来源链接：https://www.kimi.ai/news/kimi-for-science-program（Kimi 官方页面，核查日期 2026-11-30）</li></ul>
+<h3>快到期提醒</h3>
+<ul><li><strong>今天最后一天（2026-11-30 截止）</strong>：七牛 Conatus Free 每日 100M tokens（今天最后一次领取，23:59 截止）；Fireworks Muse Glimmer 免费训练；HeyGen Voice Turbo Free；WorkBuddy Hy4 Flash 免费；Qoder HungerG 免费（24:00 截止）；GOG《Dead Age 2》免费领（约 22:00 截止）</li><li><strong>Devin SWE-2 免费窗口</strong>：明天（12-01 约 16:00 北京时间）结束，SWE-2.1 免费至 12-08、SWE-2 Flash 免费至 12-05 02:00</li><li><strong>Kiroween 2026 黑客松 4000 免费 Kiro 额度</strong>：申请截止 2026-12-01 12:00 PT（北京时间 12-02 04:00），还剩不到 2 天</li></ul>
+<p>以上均来自所列官方出处，已过滤无法验证和低于价值门槛的福利。</p></article></section>
+<footer>最后更新：2026-11-30 01:19</footer>
+</div>
+</body>
+</html>
